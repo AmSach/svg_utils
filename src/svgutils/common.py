@@ -54,6 +54,3 @@ class Unit:
 
     def __truediv__(self, number):
         return self * (1.0 / number)
-
-    def __div__(self, number):
-        return self * (1.0 / number)
